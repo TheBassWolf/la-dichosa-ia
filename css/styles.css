@@ -4,8 +4,6 @@ body {
   font-family: 'Segoe UI', sans-serif;
 }
 
-/* HEADER */
-
 .main-header {
   width: 100%;
   min-height: 110px;
@@ -16,7 +14,6 @@ body {
   padding: 20px;
 }
 
-/* TITULO */
 
 .header-title {
   width: 50%;
@@ -28,14 +25,12 @@ body {
   font-weight: 700;
 }
 
-/* NAV */
 
 .header-nav {
   display: flex;
   gap: 10px;
 }
 
-/* BOTONES HEADER */
 
 .nav-btn {
   background: transparent;
@@ -52,7 +47,6 @@ body {
   color: white;
 }
 
-/* INTRO */
 
 .hero-intro {
   background: #2a2540;
@@ -60,7 +54,6 @@ body {
   border-radius: 15px;
 }
 
-/* BOTONES DE PROBLEMATICAS */
 
 .problem-grid {
   display: grid;
@@ -84,7 +77,6 @@ body {
   background: #a29bfe;
 }
 
-/* SECCIONES */
 
 .card-section {
   display: grid;
@@ -103,7 +95,6 @@ body {
   object-fit: cover;
 }
 
-/* LINKS */
 
 a {
   color: #a29bfe;
@@ -114,7 +105,6 @@ a:hover {
   text-decoration: underline;
 }
 
-/* FOOTER */
 
 footer {
   margin-top: 30px;
@@ -123,7 +113,6 @@ footer {
   text-align: center;
 }
 
-/* RESPONSIVE */
 
 @media (max-width: 768px) {
   .card-section {
